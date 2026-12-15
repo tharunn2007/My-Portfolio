@@ -68,6 +68,6 @@ Open the Terminal app and try: `help`, `about`, `techstack`, `projects`, `social
   `SITE_URL` + your keys in the dashboard env settings.
 - Update the second LICENSE line to your name if you reuse this template.
 
-## License
+
 
 
