@@ -70,4 +70,4 @@ Open the Terminal app and try: `help`, `about`, `techstack`, `projects`, `social
 
 ## License
 
-MIT — see [LICENSE](LICENSE) (original © Kuldeep Rajput, customizations © Tharunn D).
+
